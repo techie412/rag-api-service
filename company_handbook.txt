@@ -1,0 +1,381 @@
+NEXATECH SOLUTIONS PVT. LTD.
+EMPLOYEE HANDBOOK 2024
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TABLE OF CONTENTS
+1. Welcome & Company Overview
+2. Employment Policies
+3. Working Hours & Attendance
+4. Leave & Time Off
+5. Compensation & Payroll
+6. Performance Management
+7. Remote Work Policy
+8. Code of Conduct
+9. IT & Data Security
+10. Health, Safety & Benefits
+11. Grievance & Disciplinary Procedures
+12. Exit & Separation Policy
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CHAPTER 1: WELCOME & COMPANY OVERVIEW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Welcome to NexaTech Solutions. We are thrilled to have you as part of our growing team. This handbook is your comprehensive guide to understanding how we work, what we expect from our employees, and what you can expect from us in return. Please read this document carefully and reach out to the HR department if you have any questions.
+
+NexaTech Solutions was founded in 2012 with a mission to deliver cutting-edge software products for mid-market enterprises across Southeast Asia. Over the past decade, we have grown from a 12-person startup in Bengaluru to a company with over 1,400 employees across offices in Bengaluru, Hyderabad, Mumbai, Singapore, and Dubai.
+
+Our core values are Integrity, Innovation, Inclusivity, and Impact. Every policy, decision, and process at NexaTech is guided by these four pillars. We believe that a great workplace is built on trust, transparency, and mutual respect between the company and its employees.
+
+As an employee of NexaTech, you are an ambassador of our brand. This means that your actions inside and outside the workplace reflect on the organization. We ask all employees to conduct themselves professionally at all times, whether they are on a client call, attending an industry event, or posting on social media about work-related topics.
+
+This handbook is not a legal contract of employment. It is a living document that is reviewed and updated annually. The most recent version is always available on the internal HR portal at hr.nexatech.internal. In case of any conflict between this handbook and a specific employment contract, the terms of the individual employment contract will prevail.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CHAPTER 2: EMPLOYMENT POLICIES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1 TYPES OF EMPLOYMENT
+
+NexaTech employs individuals under several categories. Full-time permanent employees are those engaged for an indefinite period and are entitled to all benefits outlined in this handbook. Fixed-term contract employees are engaged for a specific project or duration and receive benefits on a pro-rata basis. Probationary employees are those within their first 6 months of joining and are subject to a structured performance review before confirmation.
+
+Interns and apprentices are engaged for defined learning periods, typically 2 to 6 months, and receive a monthly stipend rather than a formal salary. Consultants and freelancers engaged through vendor agreements are not considered employees and are not covered by this handbook.
+
+2.2 PROBATION PERIOD
+
+All new hires begin with a probation period of 6 months. During this period, either party may terminate the employment relationship with a notice period of 15 days. At the end of the probation period, the reporting manager will conduct a formal confirmation review. Based on this review, the employee may be confirmed, have their probation extended by up to 3 months, or be asked to leave the organization.
+
+A probation extension is not a negative indicator in isolation. It may be used constructively when an employee shows strong potential but requires more time to meet specific performance criteria. Extension decisions must be approved by the HR Business Partner and communicated to the employee in writing at least 15 days before the original probation end date.
+
+2.3 BACKGROUND VERIFICATION
+
+All employment offers at NexaTech are contingent upon successful completion of a background verification check. This check is conducted by an authorized third-party agency and covers identity verification, employment history for the past 7 years, educational qualifications, criminal records, and reference checks from previous employers.
+
+Employees are required to submit all necessary documents within 5 working days of joining. Providing false or misleading information during the background check process is grounds for immediate termination, even if the discrepancy is discovered after the employee has been confirmed. The company treats fraudulent documentation as a serious breach of trust.
+
+2.4 EQUAL OPPORTUNITY EMPLOYMENT
+
+NexaTech is an equal opportunity employer. We do not discriminate on the basis of gender, age, religion, caste, sexual orientation, disability, marital status, or nationality. All employment decisions including hiring, promotion, compensation, and separation are made solely based on merit, qualifications, and organizational requirements.
+
+Any employee who believes they have been subjected to discriminatory treatment must report it to the HR department immediately. All such complaints are treated with strict confidentiality and investigated thoroughly. Retaliation against anyone who reports discrimination in good faith is strictly prohibited and will result in disciplinary action.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CHAPTER 3: WORKING HOURS & ATTENDANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3.1 STANDARD WORKING HOURS
+
+The standard working week at NexaTech consists of 40 hours spread across 5 days, Monday through Friday. Core working hours are 10:00 AM to 5:00 PM in the employee's local time zone. Outside of core hours, employees have flexibility to arrange their remaining work hours based on personal productivity patterns and team coordination needs.
+
+Employees working from the office are expected to mark their attendance using the biometric system at the entrance. Remote employees must log into the company's attendance tracking system by 10:00 AM and log out at the end of their working day. Failure to mark attendance on more than 3 occasions in a month without prior approval will result in a loss of pay deduction for those days.
+
+3.2 FLEXI-HOURS POLICY
+
+NexaTech offers a flexi-hours arrangement for all employees who have completed their probation period. Under this arrangement, employees may choose to start work anywhere between 7:30 AM and 11:00 AM as long as they complete their 8 hours and are available during core hours. Flexi-hour preferences should be discussed with and approved by the reporting manager.
+
+Flexi-hours are not applicable on days when there are mandatory all-hands meetings, client presentations, or other team-specific obligations. Managers have the authority to temporarily suspend flexi-hour arrangements during critical project delivery periods, with a minimum of 48 hours advance notice to the team.
+
+3.3 OVERTIME
+
+NexaTech does not have a structured overtime pay policy for salaried employees. However, the company acknowledges that project deadlines sometimes require additional effort. In such cases, employees are encouraged to take compensatory time off within 30 days, with approval from their manager. Sustained overtime of more than 10 extra hours per week for more than 3 consecutive weeks must be escalated to the HR Business Partner for review.
+
+Employees in the support functions who work on weekends or public holidays due to operational necessity will receive compensatory off on a working day within the same calendar month. This must be documented in the leave management system by the manager.
+
+3.4 ATTENDANCE AND PUNCTUALITY
+
+Regular and punctual attendance is a fundamental job requirement. If an employee is unable to attend work on a given day, they must notify their reporting manager and mark leave in the HR system before 9:30 AM. Unplanned absences that are not recorded in the system within the same working day will be treated as loss of pay for that day.
+
+Habitual late arrivals are defined as being more than 30 minutes late to work on more than 4 occasions in a calendar month. This will be flagged in the employee's performance record and discussed during the next quarterly review. Three written warnings within a 6-month period for habitual tardiness may result in disciplinary action including salary deduction or a formal performance improvement plan.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CHAPTER 4: LEAVE & TIME OFF
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1 ANNUAL LEAVE
+
+All confirmed full-time employees are entitled to 20 days of paid annual leave per calendar year. Leave accrues at a rate of 1.67 days per month. During the probation period, employees accrue leave at the same rate but may not take more than 3 days of leave without explicit HR approval.
+
+Annual leave must be applied for in the HR portal at least 5 working days in advance for leaves of 3 days or less. For leaves exceeding 3 working days, a minimum of 15 days advance notice is required. Approval is at the manager's discretion based on team availability and project commitments.
+
+Unused annual leave of up to 10 days may be carried forward to the next calendar year. Any leave beyond this threshold that remains unused at year-end will lapse. Employees who exit the organization will have their remaining accrued leave encashed as part of their final settlement, provided the leave is approved and not lapsed.
+
+4.2 SICK LEAVE
+
+Employees are entitled to 12 days of paid sick leave per calendar year. Sick leave does not carry forward and cannot be encashed. For sick leave of 1 to 2 consecutive days, self-certification in the HR system is sufficient. For sick leave of 3 or more consecutive days, a medical certificate from a registered medical practitioner must be submitted within 2 working days of returning to work.
+
+Sick leave taken immediately before or after a public holiday or a weekend will require medical documentation regardless of duration. This policy is in place to prevent misuse and ensure that paid sick leave is available for genuine health needs. Suspected misuse of sick leave will be investigated and may result in disciplinary action.
+
+4.3 MATERNITY LEAVE
+
+Female employees who have worked at NexaTech for a minimum of 6 months are entitled to 26 weeks of fully paid maternity leave as per the Maternity Benefit Act, 1961. Employees expecting a child must notify HR and their manager at least 8 weeks before the expected date of delivery. The leave can begin up to 8 weeks prior to the due date.
+
+In case of miscarriage or medical termination of pregnancy, female employees are entitled to 6 weeks of paid leave from the date of the incident. In case of adoption of a child under 3 months of age, the adopting mother is entitled to 12 weeks of paid leave from the date of adoption. NexaTech also provides a paid nursing break of one hour per day for the first 15 months after childbirth, in addition to regular break times.
+
+4.4 PATERNITY LEAVE
+
+Male employees and partners in same-sex relationships are entitled to 2 weeks of fully paid paternity leave, to be taken within 3 months of the birth or adoption of a child. Paternity leave must be applied for in the HR system at least 4 weeks in advance where possible. This benefit is available to confirmed employees with a minimum of 6 months of service.
+
+4.5 BEREAVEMENT LEAVE
+
+NexaTech provides up to 5 days of paid bereavement leave in the event of the death of an immediate family member. Immediate family is defined as a spouse, child, parent, sibling, or parent-in-law. For the death of an extended family member such as a grandparent, aunt, uncle, or cousin, up to 2 days of paid bereavement leave is provided.
+
+Bereavement leave is granted on compassionate grounds and does not require advance notice. Employees should notify their manager as soon as possible and submit documentation (such as a death certificate or obituary) upon return. Additional unpaid leave may be granted at the manager's discretion for exceptional circumstances.
+
+4.6 PUBLIC HOLIDAYS
+
+NexaTech observes a list of 12 mandatory national public holidays per year as declared by the central government. In addition, employees may opt for 4 optional holidays from a list of regional and religious holidays published at the beginning of each calendar year. Optional holidays must be applied for in the HR system and approved by the manager in advance.
+
+Employees required to work on a mandatory public holiday will receive either a compensatory off or additional pay at 1.5 times their daily rate, at the company's discretion. Optional holiday work follows the same policy but requires explicit manager approval and documentation of business need.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CHAPTER 5: COMPENSATION & PAYROLL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5.1 SALARY STRUCTURE
+
+Employee compensation at NexaTech is structured into fixed and variable components. The fixed component includes Basic Salary, House Rent Allowance (HRA), and Special Allowance. The variable component includes a performance-linked bonus that is paid annually based on both individual and company performance.
+
+Basic Salary forms 40% of the Cost to Company (CTC). HRA is 50% of basic salary for employees in metro cities (Bengaluru, Mumbai, Hyderabad, Chennai, Delhi) and 40% for employees in non-metro locations. The remaining components are structured to optimize tax efficiency while complying with applicable labor laws.
+
+5.2 PAYROLL PROCESSING
+
+Salaries are processed on the last working day of every calendar month. Salary is disbursed directly into the bank account registered with the HR system. Employees must ensure their bank account details are accurate and up to date. Changes to bank account details must be submitted to payroll@nexatech.com with supporting documentation at least 15 days before the next pay cycle.
+
+Payslips are made available on the employee self-service portal by the 5th of the following month. Employees should review their payslips carefully and report any discrepancies to payroll within 7 days. Errors reported after this window may be adjusted in the following month's cycle.
+
+5.3 PERFORMANCE BONUS
+
+The annual performance bonus is paid in April for the financial year ending in March. The bonus pool is determined by the company's overall financial performance and is then distributed based on individual performance ratings. An employee who receives a rating of "Exceptional" receives 20% of their annual CTC as a bonus. "Exceeds Expectations" receives 15%, "Meets Expectations" receives 10%, and "Below Expectations" receives no bonus.
+
+Employees must be on the payroll as of March 31st of the relevant financial year to be eligible for the bonus. Employees who resign before March 31st or who are under a performance improvement plan at the time of bonus processing are not eligible for the bonus payout.
+
+5.4 SALARY REVISIONS
+
+NexaTech conducts salary reviews annually in April, aligned with the financial year cycle. Revisions are based on individual performance, market benchmarking, and organizational budget. Not all employees receive a revision every year; revisions are merit-based and not guaranteed.
+
+Salary revision letters are issued by April 30th for the new financial year. The revised salary is effective from April 1st, and the difference for April is paid in May's salary cycle. Employees on a performance improvement plan at the time of revision are typically not eligible for an increment until they have successfully exited the plan.
+
+5.5 EXPENSE REIMBURSEMENT
+
+Business-related expenses such as client entertainment, travel, and equipment purchases may be reimbursed upon submission of original receipts and a completed expense claim form. Claims must be submitted through the expense management module in the HR portal within 30 days of the expense being incurred.
+
+Expense claims older than 30 days will not be processed unless accompanied by written approval from the HR Business Partner and the employee's manager. The company reserves the right to reject claims that do not comply with the expense policy or that are deemed non-business-related. Advance payments for travel exceeding INR 10,000 may be requested 5 working days before travel.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CHAPTER 6: PERFORMANCE MANAGEMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6.1 PERFORMANCE REVIEW CYCLE
+
+NexaTech follows a continuous performance management system that includes quarterly check-ins and an annual formal review. The annual review takes place in March and determines performance ratings, bonus eligibility, and compensation revisions.
+
+Quarterly check-ins are conducted between the employee and reporting manager and are documented on the HR platform. These discussions cover progress on goals, feedback on competencies, and any support required by the employee. Check-ins are not rated but feed into the annual review narrative.
+
+6.2 GOAL SETTING
+
+At the beginning of each financial year (April), employees and managers collaboratively set OKRs (Objectives and Key Results) or KPIs relevant to the employee's role. Goals must be SMART — Specific, Measurable, Achievable, Relevant, and Time-bound.
+
+Goals are entered into the HR system by April 30th and require manager approval before they are locked. Employees may request a goal revision mid-year if business priorities shift significantly. Any revision must be approved by both the manager and the HR Business Partner and documented in the system.
+
+6.3 PERFORMANCE RATINGS
+
+The annual performance is assessed using a five-point rating scale. "Exceptional" is reserved for employees who significantly exceed all goals and demonstrate outstanding leadership and innovation. "Exceeds Expectations" is for those who consistently deliver beyond set targets. "Meets Expectations" is the standard rating for solid performers who achieve their goals.
+
+"Partially Meets Expectations" is given to employees who have delivered some but not all of their targets and may require additional support or focus. "Below Expectations" is for employees who have not met their goals and whose performance is a concern. This rating automatically triggers a Performance Improvement Plan (PIP).
+
+6.4 PERFORMANCE IMPROVEMENT PLAN
+
+A Performance Improvement Plan (PIP) is a structured 60 to 90 day program designed to help employees who are underperforming. The PIP outlines specific performance gaps, measurable targets to be achieved during the plan period, and the support that will be provided to the employee.
+
+Progress under a PIP is reviewed every two weeks. Successful completion of a PIP results in the employee returning to regular performance management. Failure to meet PIP targets may result in separation from the organization. Employees on a PIP are not eligible for promotions, salary revisions, or lateral transfers during the plan period.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CHAPTER 7: REMOTE WORK POLICY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7.1 HYBRID WORK MODEL
+
+NexaTech follows a hybrid work model. Confirmed employees are expected to work from the office a minimum of 3 days per week, Tuesday through Thursday being preferred office days. The remaining 2 days may be worked remotely. Specific team requirements may differ and will be communicated by the respective department head.
+
+Employees on probation are required to work from the office 5 days a week during their first 3 months to facilitate onboarding, mentorship, and integration into the team culture. After 3 months, probationary employees may transition to the hybrid model with manager approval.
+
+7.2 ELIGIBILITY FOR REMOTE WORK
+
+Remote work eligibility is determined by role type. Employees in roles that require physical presence, such as IT infrastructure, facilities, and front desk operations, are not eligible for remote work. Employees in client-facing roles must be in the office on days when in-person meetings are scheduled.
+
+Employees may request fully remote work on a temporary basis for genuine personal or medical reasons. Such requests must be submitted to HR with supporting documentation and are approved on a case-by-case basis for a maximum duration of 8 weeks. Requests for permanent full-time remote work are evaluated based on role criticality, performance history, and business need.
+
+7.3 HOME OFFICE REQUIREMENTS
+
+Employees working remotely are responsible for maintaining a professional and distraction-free work environment. The company does not provide home office equipment beyond the standard laptop and peripherals issued at the time of joining. Employees who require an ergonomic chair, additional monitor, or other peripherals may apply for a one-time home office allowance of INR 10,000 after 12 months of employment.
+
+Employees must ensure that their internet connection meets a minimum speed of 20 Mbps for stable participation in video calls. Use of public WiFi networks for accessing company systems is prohibited. Employees must connect to the company VPN whenever accessing internal tools or confidential data from outside the office premises.
+
+7.4 REMOTE WORK CONDUCT
+
+Employees working remotely are expected to maintain the same standards of availability, responsiveness, and professionalism as they would in the office. This includes being on camera during team meetings unless there is a specific reason communicated in advance, responding to messages within 30 minutes during core hours, and maintaining accurate attendance records.
+
+Monitoring tools such as activity trackers or screen capture software are not used by NexaTech. The company operates on a foundation of trust. However, performance is still measured by output and deliverables, and any sustained drop in productivity while working remotely may result in the remote work privilege being revoked by the manager.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CHAPTER 8: CODE OF CONDUCT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8.1 PROFESSIONAL BEHAVIOR
+
+All employees are expected to treat colleagues, clients, vendors, and visitors with respect and courtesy at all times. Rude, threatening, or abusive behavior — whether verbal, physical, or digital — will not be tolerated and is grounds for immediate disciplinary action.
+
+Employees must maintain confidentiality regarding sensitive company information, client data, and internal business discussions. Sharing confidential information with unauthorized parties — including friends, family, or former colleagues — is a serious breach that may result in legal action in addition to termination.
+
+8.2 CONFLICT OF INTEREST
+
+Employees must avoid situations where personal interests conflict with the interests of NexaTech. This includes holding financial interests in competitor companies, accepting gifts or favors from vendors beyond a value of INR 2,000, or using company resources for personal financial gain.
+
+Any potential conflict of interest must be disclosed to the HR department immediately upon becoming aware of it. Non-disclosure of a conflict is treated more seriously than the conflict itself. The company will work with the employee to find an appropriate resolution, which may include recusal from relevant decisions or divestiture of the conflicting interest.
+
+8.3 WORKPLACE HARASSMENT
+
+NexaTech has a zero-tolerance policy for any form of workplace harassment including sexual harassment, bullying, and discrimination. All complaints are handled under the framework of the Prevention of Sexual Harassment (POSH) Act, 2013 by the Internal Complaints Committee (ICC).
+
+Any employee who experiences or witnesses harassment must report it to the ICC, HR, or through the anonymous ethics hotline at ethics@nexatech.com. Complainants are protected from retaliation. All investigations are completed within 90 days of the complaint being filed, and both parties are informed of the outcome in writing.
+
+8.4 SOCIAL MEDIA CONDUCT
+
+Employees are free to use personal social media platforms but must exercise care when posting about work-related matters. Employees must not share confidential company information, client names without permission, unreleased product details, or internal disputes on public platforms.
+
+When identifying themselves as NexaTech employees online, staff must clarify that any opinions expressed are personal and not representative of the company. Employees who post content that is defamatory, discriminatory, or damaging to the company's reputation may face disciplinary action including termination, regardless of whether the post was made from a personal account or during non-working hours.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CHAPTER 9: IT & DATA SECURITY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+9.1 ACCEPTABLE USE OF COMPANY SYSTEMS
+
+Company-issued laptops, phones, and software licenses are provided for business use only. Limited personal use is acceptable provided it does not interfere with work, consume significant bandwidth, or expose the company to legal or security risks. Installing unlicensed software, games, or file-sharing applications on company devices is strictly prohibited.
+
+Employees must not use company systems to access, store, or distribute illegal content, including pirated software, adult content, or content that promotes hate or violence. Violation of this policy may result in disciplinary action up to and including termination and, where applicable, referral to law enforcement.
+
+9.2 PASSWORD AND ACCOUNT SECURITY
+
+Every employee is responsible for protecting their system credentials. Passwords must be at least 12 characters long and include uppercase and lowercase letters, numbers, and special characters. Passwords must be changed every 90 days. Reusing any of the previous 5 passwords is not permitted.
+
+Multi-factor authentication (MFA) is mandatory for all company accounts including email, HR systems, code repositories, and cloud tools. Employees must never share their login credentials with anyone, including other employees or IT support staff. If you suspect your account has been compromised, immediately contact the IT helpdesk at itsupport@nexatech.com.
+
+9.3 DATA CLASSIFICATION AND HANDLING
+
+NexaTech classifies data into four levels: Public, Internal, Confidential, and Restricted. Public data is information cleared for external distribution, such as marketing materials. Internal data is for company use only and should not be shared externally without approval. Confidential data includes client information, financial records, and HR data, which must be encrypted at rest and in transit.
+
+Restricted data includes trade secrets, unreleased product roadmaps, and M&A-related information. Access to restricted data is granted on a need-to-know basis and requires explicit approval from the CISO and the relevant department head. Unauthorized access to or transfer of restricted data is a terminable offense.
+
+9.4 INCIDENT REPORTING
+
+Employees who discover a security incident — such as a phishing email, a suspicious login, unauthorized data access, or a lost device — must report it to the IT Security team within 1 hour of discovery by emailing security@nexatech.com or calling the 24/7 security hotline. Delay in reporting may worsen the impact of the incident and may itself be treated as a policy violation.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CHAPTER 10: HEALTH, SAFETY & BENEFITS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+10.1 HEALTH INSURANCE
+
+All confirmed employees and their immediate family (spouse and up to 2 dependent children) are covered under the company's group health insurance plan. The sum insured is INR 5,00,000 per family per year. The insurance covers hospitalization, pre- and post-hospitalization expenses, daycare procedures, and domiciliary treatment.
+
+Coverage begins from the date of confirmation of employment. Employees on probation may opt into the plan by paying the premium themselves; HR will facilitate the enrollment. The insurance provider can be accessed through the NexaTech employee benefits portal. A cashless facility is available at over 6,000 network hospitals across India.
+
+10.2 TERM LIFE INSURANCE
+
+NexaTech provides a group term life insurance cover of 3 times the employee's annual CTC, up to a maximum of INR 1 crore. This cover is in place from the date of joining and requires no premium contribution from the employee. Employees must nominate a beneficiary in the HR system within 30 days of joining. The nomination can be changed at any time through the employee portal.
+
+10.3 EMPLOYEE ASSISTANCE PROGRAM
+
+NexaTech offers a confidential Employee Assistance Program (EAP) that provides free access to licensed counselors for mental health support, financial guidance, legal advice, and relationship counseling. The EAP is available to all employees and their immediate family members 24 hours a day, 7 days a week.
+
+The EAP can be accessed by calling the dedicated helpline at 1800-XXX-XXXX or through the EAP portal linked from the company intranet. All interactions with the EAP are strictly confidential. NexaTech does not receive individual usage data or the nature of the issues discussed. Employees are encouraged to use this resource without hesitation.
+
+10.4 WORKPLACE SAFETY
+
+NexaTech is committed to maintaining a safe and healthy work environment in compliance with all applicable regulations. All offices are equipped with fire safety equipment, emergency exits, first aid kits, and trained safety officers. Emergency evacuation drills are conducted twice a year.
+
+Employees must not engage in any activity that creates a safety hazard for themselves or others. Any unsafe condition or near-miss incident must be reported to the facilities team immediately. Employees who sustain a work-related injury must report it to HR within the same day to initiate the workplace injury protocol and ensure access to medical support.
+
+10.5 WELLNESS BENEFITS
+
+The company reimburses up to INR 5,000 per year toward wellness expenses for confirmed employees. Eligible expenses include gym memberships, yoga classes, fitness equipment, meditation apps, and other health and wellness activities. Employees must submit receipts through the HR portal to claim this benefit by December 31st of each year.
+
+Unused wellness benefits do not carry forward to the next year. NexaTech also organizes quarterly wellness events including step challenges, mental health webinars, and nutrition workshops. Participation in these events is voluntary and encouraged but not mandatory.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CHAPTER 11: GRIEVANCE & DISCIPLINARY PROCEDURES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+11.1 RAISING A GRIEVANCE
+
+NexaTech believes that all employees should have a safe and accessible channel to raise concerns. If an employee has a grievance related to their work, working conditions, or treatment by colleagues or management, they should first attempt to resolve it informally with their direct manager.
+
+If the issue is not resolved within 5 working days, the employee may escalate formally by submitting a written grievance to the HR Business Partner. HR will acknowledge the grievance within 2 working days and initiate an investigation. The employee will be informed of the outcome within 21 working days of the formal submission. If the employee is not satisfied with the outcome, they may appeal to the HR Head, whose decision will be final.
+
+11.2 DISCIPLINARY PROCESS
+
+When a violation of company policy is identified, the HR department will initiate a fair and transparent disciplinary process. This begins with a fact-finding investigation, during which the employee will be given an opportunity to present their perspective. No disciplinary action will be taken until the investigation is complete.
+
+Depending on the severity of the violation, the disciplinary action may range from a verbal warning to a written warning, a final written warning, suspension without pay, demotion, or termination. Gross misconduct — such as theft, violence, fraud, or serious data breaches — may result in summary dismissal without prior warnings and without the standard notice period.
+
+11.3 APPEAL PROCESS
+
+Employees who believe a disciplinary decision was unfair may appeal within 7 working days of receiving the decision in writing. Appeals must be submitted in writing to the HR Head and must state the specific grounds for the appeal. The HR Head will review the case independently and communicate the outcome within 14 working days. The appeal decision is final and binding.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CHAPTER 12: EXIT & SEPARATION POLICY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+12.1 RESIGNATION
+
+An employee wishing to resign must submit a written resignation letter to their reporting manager and HR. The standard notice period is 60 days for confirmed employees and 15 days for probationary employees. Managers may, at their discretion, accept a shorter notice period in writing. Employees are expected to serve their full notice period while maintaining their normal responsibilities and professional conduct.
+
+During the notice period, the employee must complete all pending work, prepare a detailed handover document, and transfer all company assets including laptops, access cards, and documents. Failure to provide an adequate handover may result in withholding of the final settlement.
+
+12.2 RELIEVING AND FULL AND FINAL SETTLEMENT
+
+Upon completion of the notice period, the employee will receive a formal relieving letter confirming their last date of employment and the role held. The Full and Final (F&F) settlement, including the last month's salary, encashment of earned leave, gratuity (if eligible), and any outstanding expenses, will be processed within 45 days of the last working day.
+
+Gratuity is paid to employees who have completed at least 5 continuous years of service, as per the Payment of Gratuity Act. The formula for gratuity calculation is: (Last drawn basic salary x 15 x years of service) / 26. Employees are responsible for ensuring their bank details in the HR system are current at the time of exit to avoid delays in F&F payment.
+
+12.3 NOTICE PERIOD BUYOUT
+
+Employees may request to buy out a portion of their notice period by paying the equivalent salary for the days they wish to skip. The maximum buyout allowed is 30 days of the 60-day notice period. Buyout requests must be approved by both the reporting manager and the HR Business Partner. The amount will be deducted from the F&F settlement.
+
+12.4 COMPANY PROPERTY RETURN
+
+All company property must be returned on or before the last working day. This includes the laptop, charger, ID card, access badges, company mobile phone (if issued), and any physical documents or intellectual property. An IT clearance must be obtained from the IT department and signed off before exit formalities are completed.
+
+Failure to return company property will result in the value of the asset being deducted from the F&F settlement. In cases of deliberate damage or non-return of high-value assets, the company reserves the right to take legal action.
+
+12.5 NON-SOLICITATION AND NON-DISCLOSURE POST EXIT
+
+By accepting employment at NexaTech, employees agree to a 12-month post-employment restriction on soliciting NexaTech's clients or employees for a competing business. This restriction is in addition to the confidentiality obligations that continue indefinitely after employment ends.
+
+Employees who share confidential information — including client lists, product roadmaps, pricing strategies, or proprietary algorithms — after separation will be subject to legal action under applicable intellectual property and trade secret laws. Employees are required to sign a formal exit declaration confirming their understanding of these obligations on their last working day.
+
+12.6 REHIRE ELIGIBILITY
+
+Employees who leave NexaTech on good terms — meaning they served their full notice period, returned all company assets, and had no active disciplinary action — are eligible for rehire consideration. Former employees applying for re-employment will go through the standard hiring process but may have their previous tenure taken into account.
+
+Employees who were terminated for cause, who abandoned their role without notice, or who are under a non-compete clause violation are not eligible for rehire. The HR department maintains a record of exit circumstances for all former employees.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+END OF HANDBOOK
+
+This document was last reviewed and approved by the Human Resources Department of NexaTech Solutions Pvt. Ltd. in January 2024. For questions, please contact hr@nexatech.com or visit the HR Help Desk on the ground floor of any NexaTech office.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
